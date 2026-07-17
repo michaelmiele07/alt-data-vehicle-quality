@@ -1,0 +1,8 @@
+{
+ "n_parent_months": 2384,
+ "n_spikes": 217,
+ "p_recall90_given_spike": 0.6221,
+ "p_recall90_no_spike": 0.5404,
+ "diff": 0.0817,
+ "perm_pvalue": 0.0965
+}
