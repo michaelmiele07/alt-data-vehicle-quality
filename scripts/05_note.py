@@ -72,6 +72,14 @@ story = [
         "component-level velocity conditioned on an open investigation, which I flag as the next iteration rather "
         "than claim as a result.", S["body"]),
 
+    KeepTogether([Paragraph("Is it material? Yes — Mazda has no earnings cushion", S["h"]),
+    Paragraph(
+        "Mazda earned <b>¥35.1B (≈$235M) in FY-March-2026, down 69%</b>, against a ~$4.2B market cap. A steering-rack "
+        "recall across MY2024–26 CX-90/CX-70 (~120–180K US vehicles) plausibly costs the same order of magnitude as "
+        "that entire year's net income, and CX-90 US sales are already down ~40% YTD — so escalation of RQ26002 is an "
+        "asymmetric negative for 7261.T (the US ADRs are too thin to be the trade). If complaints revert instead, "
+        "little is lost: the thesis is probabilistic and dated.", S["body"])]),
+
     KeepTogether([Paragraph("Limitations", S["h"]),
     Paragraph(
         "No sales denominator (complaints-per-vehicle-sold is the right metric; registration data is paywalled); "
