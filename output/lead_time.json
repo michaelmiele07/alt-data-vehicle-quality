@@ -1,0 +1,18 @@
+{
+ "n_incidents_2024plus": 163719,
+ "incident_to_filing_days": {
+  "median": 9,
+  "p25": 1.0,
+  "p75": 46.0
+ },
+ "filing_to_public_days": {
+  "median": 0,
+  "p25": 0.0,
+  "p75": 0.0
+ },
+ "incident_to_public_days": {
+  "median": 9,
+  "p25": 1.0,
+  "p75": 46.0
+ }
+}

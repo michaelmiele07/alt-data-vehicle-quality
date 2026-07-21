@@ -15,6 +15,15 @@ market cap. A steering-rack recall across MY2024–26 CX-90/CX-70 (~120–180K U
 plausibly costs the same order of magnitude as that entire year's net income, and CX-90 US
 sales are already down ~40% YTD — an asymmetric negative for 7261.T into a dated catalyst.
 
+**Severity check:** weighting complaints by NHTSA's crash/fire/injury/death fields shows the
+2026 spike is high-volume but low-severity (5 crashes, 3 injuries in 147 H1 steering
+complaints) — a scope-and-cost story, not an acute-injury one. Mazda holds near the top on
+severity-weighted share (z=1.85) but drops to z=0.88 on severe-only complaints.
+
+**Lead time:** across 163,719 recent complaints, the median gap from incident to public file
+is **9 days**, and NHTSA publishes same-day — so the signal leads earnings disclosure by
+weeks to months.
+
 **Validation, reported honestly:** across 2,384 parent-months, a z≥2 spike is followed by a
 ≥100k-unit recall within 90 days **62.2% of the time vs a 54.0% base rate** (permutation
 p = 0.10) — directionally supportive, not significant at 5%, and stated as such.
@@ -31,6 +40,8 @@ validated), or Mazda steering complaints revert below 8/month (signal was public
 3. `scripts/03_signal.py` — complaint-*share* z-scores vs trailing 24-month baseline per parent; Q2-2026 snapshot; spike→major-recall lead-lag test with within-parent permutation p-value; model-level hot spots.
 4. `scripts/04_figure.py` — two-panel figure (Mazda steering time series + z-score board).
 5. `scripts/05_note.py` — renders the PDF note (reportlab).
+6. `scripts/06_severity_and_lag.py` — weights complaints by crash/fire/injury/death; measures incident→public lead time.
+7. `scripts/07_timeseries_figure.py` — complaint-share z-score time series over total volume.
 
 ## Data
 
