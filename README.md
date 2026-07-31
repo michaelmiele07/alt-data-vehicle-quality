@@ -2,7 +2,7 @@
 
 NHTSA consumer-complaint velocity as a leading quality signal for listed automakers.
 
-## Headline result (as of 2026-07-17)
+## Headline result (as of 2026-07-31)
 
 Mazda screens as the outlier at **z = +2.0** on Q2-2026 complaint share, driven by MY2024
 CX-90 steering complaints: **~3/month (2022–2025) → 20–34/month (Jan–May 2026)** after the

@@ -34,8 +34,8 @@ doc = SimpleDocTemplate(f"{OUT}/vehicle_quality_signal_note.pdf", pagesize=lette
                         topMargin=0.7*inch, bottomMargin=0.65*inch)
 story = [
     Paragraph("Complaint Velocity: NHTSA Safety Complaints as a Leading Quality Signal for Automakers", S["title"]),
-    Paragraph("Alt-data research note &nbsp;·&nbsp; Michael Miele &nbsp;·&nbsp; July 21, 2026 &nbsp;·&nbsp; "
-              "NHTSA ODI complaints through July 16, 2026; recalls through July 14, 2026", S["sub"]),
+    Paragraph("Alt-data research note &nbsp;·&nbsp; Michael Miele &nbsp;·&nbsp; July 31, 2026 &nbsp;·&nbsp; "
+              "NHTSA ODI complaints through July 29, 2026; recalls through July 28, 2026", S["sub"]),
     HRFlowable(width="100%", thickness=0.7, color=HexColor(RULE), spaceAfter=8),
 
     Paragraph("Data and signal construction", S["h"]),
@@ -63,11 +63,12 @@ story = [
         "then 20 to 34 per month from January to May 2026</b>, concentrated in the MY2024 CX-90. Mazda recalled "
         "43,752 vehicles for \"sticky steering\" in January 2024 (campaign 24V022) with a re-grease remedy. About 98% "
         "were repaired, yet the complaints kept coming, and NHTSA opened Recall Query <b>RQ26002</b> on January 26, "
-        "2026 to test whether that remedy failed. Mazda has filed no recall at all in 2026, so a second and costlier "
-        "hardware recall (steering racks rather than grease) across the MY2024-26 CX-90 and CX-70, plus a pending "
-        "class action, is still on the table. One caveat I hold in view: the surge starts the month the investigation "
-        "made news, so some of it is publicity-driven filing. It has eased from 31 in May to 11 in June, still three "
-        "to five times the old baseline.", S["body"]),
+        "2026 to test whether that remedy failed. As of late July, Mazda has still filed no 2026 recall on this "
+        "issue, so a second and costlier hardware recall (steering racks rather than grease) across the MY2024-26 "
+        "CX-90 and CX-70, plus a pending class action, is still on the table. One caveat: the surge starts the month "
+        "the investigation made news, so some of it is publicity-driven. It peaked near 31 per month in spring, then "
+        "eased to 9 in June and 11 in July, about three times the old baseline and close to the reversion threshold "
+        "in my pre-registered check below.", S["body"]),
 
     Image(f"{OUT}/figure1.png", width=6.55*inch, height=6.55*inch*627/1549),
     Spacer(1, 3),
@@ -76,7 +77,7 @@ story = [
     Paragraph(
         "Not every complaint carries the same cost, so I weighted them with NHTSA's structured fields (crash, fire, "
         "injuries, deaths) instead of reading tone from the free text. The read on Mazda is a useful corrective:", S["body"]),
-    B("Of the 147 CX-90 steering complaints in H1 2026, <b>5 involved a crash and 3 reported injuries, with no "
+    B("Of the 152 CX-90 steering complaints in H1 2026, <b>5 involved a crash and 3 reported injuries, with no "
       "deaths</b>. Across all Mazda steering complaints on record, about 9% involved a crash; the 2026 batch runs "
       "lower, near 3%."),
     B("When I rebuild the board on <b>severity-weighted</b> share, Mazda holds near the top (z = 1.85). When I "
@@ -87,7 +88,7 @@ story = [
 
     Paragraph("How early is the signal? A median of nine days", S["h"]),
     Paragraph(
-        "For a leading indicator to be worth anything, it has to show up before the news does. Across 163,719 "
+        "For a leading indicator to be worth anything, it has to show up before the news does. Across 166,561 "
         "complaints tied to 2024-plus incidents, the median gap from the incident date to the record appearing in "
         "the public file is <b>9 days</b> (25th to 75th percentile: 1 to 46 days), and NHTSA publishes the same day "
         "it receives a filing. So a component problem becomes visible in this data weeks to months before it would "
